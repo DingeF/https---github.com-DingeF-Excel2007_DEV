@@ -1,0 +1,20 @@
+<customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui">
+  <ribbon>
+    <tabs>
+      <tab id="tabCustomTools" label="工具扩展">
+        <group id="grpRowDesc" label="行描述">
+          <button id="btnRowDescGenerate"
+                  label="生成行描述文本"
+                  onAction="GenerateRowDescriptionsForSheet"
+                  imageMso="TextBox"
+                  size="large" />
+          <button id="btnImportExternalSheets"
+                  label="导入外部Excel库"
+                  onAction="ImportExternalSheets"
+                  imageMso="FileOpen"
+                  size="large" />
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>
